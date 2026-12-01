@@ -25,4 +25,4 @@ Oportunidades **remotas** (CLT ou PJ) em automação, dados e suporte júnior em
 ## Contato
 
 - LinkedIn: [linkedin.com/in/leonardo-reis-cloud](https://linkedin.com/in/leonardo-reis-cloud)
-- E-mail: leonardo.brasil.ra@gmail.com
+- E-mail: sinapsedigital.sp@gmail.com
