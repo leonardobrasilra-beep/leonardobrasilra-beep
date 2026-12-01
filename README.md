@@ -15,7 +15,6 @@ Mais de 12 anos à frente do meu próprio negócio de varejo. Agora estou migran
 
 ## Formação
 
-- Engenharia de Software — FMU (cursando)
 - Tecnólogo em Computação em Nuvem (Google Cloud) — Cruzeiro do Sul (cursando)
 
 ## Estou buscando
